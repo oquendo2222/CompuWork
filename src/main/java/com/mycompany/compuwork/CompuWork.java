@@ -40,6 +40,8 @@ public class CompuWork {
         servicioEmpleado.asignarEmpleadoADepartamento(empleado1, departamento1);
 
         System.out.println(servicioEmpleado.obtenerTodosLosEmpleados());
+        
     }
+
 }
 
